@@ -1,0 +1,218 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: gill sans, sans-serif;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+}
+#header{
+    position: fixed;
+    height: 13%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    background-color:white;
+    justify-content: space-around;
+}
+#fakeheader{
+    height: 13%;
+    width: 100%;
+
+}
+#logo{
+    height: 70%;
+}
+#logo img{
+    height: 100%;
+    width: 100%;
+    object-fit:cover;
+}
+.texts{
+    font-size: 20px;
+    color:rgb(8, 8, 46);
+    display : flex;
+}
+.texts:hover{
+    color:rgb(38, 56, 158);
+}
+#contact{
+    font-weight:lighter;
+    text-align:center;
+    color:rgb(78, 73, 73);
+}
+#login{
+    display: flex;
+    padding: 10px;
+    border-radius: 50px;
+}
+#login:hover{
+    background-color: lightblue;
+}
+.icon{
+    border-radius: 50%;
+    padding: 10px;
+    margin: 2px;
+}
+.icon:hover{
+    background-color: lightblue;
+}
+#try{
+    padding: 10px 20px;
+    background-color:green;
+    color:white;
+
+}
+#try:hover{
+    background-color: rgb(10, 53, 10);
+}
+#page1{
+    height: 87%;
+    width: 100%;
+    background-color: white;
+    background-image: url(https://unsplash.com/photos/a-couple-of-bees-flying-next-to-each-other-ui1H9e482QM);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 90%;
+}
+#strip{
+    height: 8%;
+    width: 100%;
+    background-color:rgb(8, 8, 46);
+    color:white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#strip p{
+    margin-right: 20px;
+}
+#strip u{
+    font-weight: lighter;
+}
+#content{
+    height: 76%;
+    width: 100%;
+    display:flex;
+    align-items: center;
+    justify-content: space-around;
+    
+}
+#box1{
+    height: 90%;
+    width: 52%;
+   
+}
+ #box1 h1{
+    font-weight: 600;
+    color: rgb(8, 8, 46);
+    font-size: 50px;
+    margin: 30px 50px;
+
+    
+}
+#para{
+    margin: 30px 50px;
+} 
+#para p{
+    word-spacing :normal;
+    font-size: x-large;
+}
+#btns{
+    display: flex;
+     margin: 1px 50px;
+
+}
+#btn1{
+    text-align:center;
+    margin: 10px;
+    width: 23%;
+    padding: 10px 20px;
+    color: white;
+    background-color: rgb(13, 59, 75);
+    border-radius: 5px;
+}
+#btn1:hover{
+    background-color: rgb(13, 13, 76);
+}
+#btn2:hover{
+    background-color: lightblue;
+    color: rgb(3, 3, 39);
+    border-color: rgb(3, 3, 39);
+}
+#btn2{
+    border-radius: 5px;
+    text-align: center;
+    margin: 10px;
+    width: 23%;
+    padding: 10px 20px ;
+    border: 2px solid rgb(13, 59, 75);
+    color: rgb(13,59,75);
+}
+
+#box2{
+    /* color: rgb(31, 70, 201); */
+    height: 95%;
+    width: 48%;
+    
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#box2 img{
+    object-fit: cover;
+}
+.main{
+    position: absolute;
+    border-radius: 20px;
+    border: 1px solid rgb(240, 123, 26);
+    overflow: hidden;
+}
+#photo{
+    object-fit: cover;
+    border-radius: 20px;
+    height: 350px;
+    width: 600px;
+    border: solid white;
+
+}
+#vd{
+    width: 400px;
+    height: 240px;
+    background-color: rgb(170, 203, 230);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: solid rgb(170, 203, 230);
+}
+#vd video{
+    border-radius: 20px;
+    
+}
+
+
+#heading{
+    height: 16%;
+    width: 100%;
+    /* background-color: white; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(8, 8, 46);
+}
+#heading h1{
+    font-weight:600;
+}
+#page2{
+    height: 87%;
+    width: 100%;
+    background-color: brown;
+}
